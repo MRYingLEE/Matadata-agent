@@ -1,5 +1,7 @@
 # Design of a Metadata Agent
 
+![A design of Metadata Agent](./A%20design%20of%20Metadata%20Agent.png)
+
 ## Background
 
 This design proposes a metadata-focused agent as an alternative to a more general-purpose assistant pattern. A general agent can answer metadata questions, but it often adds unnecessary latency and prompt overhead for a workload that is narrower, more structured, and more stable than open-ended assistance.
